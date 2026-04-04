@@ -1,8 +1,4 @@
-"""
-app.py — Flask web app for the PDF Summarizer
-Usage: python app.py
-Then open: http://localhost:5000
-"""
+
 
 import os
 import uuid
@@ -21,7 +17,6 @@ def allowed_file(filename):
     return "." in filename and filename.rsplit(".", 1)[1].lower() in ALLOWED_EXT
 
 
-# ── HTML Template ─────────────────────────────────────────────────────────────
 HTML = """<!DOCTYPE html>
 <html lang="en">
 <head>
